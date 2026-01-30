@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+
 const product = require('../controllers/productcontroller');
 const auth = require('../middleware/authmiddleware.js');
 
@@ -11,4 +12,4 @@ router.get('/:id', product.getOne);
 router.put('/:id', product.update);
 router.delete('/:id', product.remove);
 
-//module.exports = router;
+module.exports = router;

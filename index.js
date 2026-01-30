@@ -1,9 +1,12 @@
 require('dotenv').config();
+
 const app = require('./src/app');
 const connectDB = require('./src/config/db');
 
 connectDB();
 
-app.listen(process.env.PORT, () => {
-  console.log('Servidor corriendo');
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log('Servidor corriendo en puerto ' + PORT);
 });
